@@ -1,3 +1,4 @@
 data/
 *.csv
+!src/tests/fixtures/*.csv
 */.ipynb_checkpoints
